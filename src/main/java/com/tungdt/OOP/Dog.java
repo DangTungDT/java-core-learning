@@ -1,6 +1,6 @@
 package com.tungdt.OOP;
 
-public class Dog extends Animal{
+public class Dog extends Animal {
 
     private int age;
     public Dog(String name) {
@@ -25,6 +25,11 @@ public class Dog extends Animal{
     }
 
     @Override
+    public void run() {
+        System.out.println("Dog run!");
+    }
+
+    @Override
     public void makeSound() {
         System.out.println("Gau gau gau");
     }
@@ -33,5 +38,4 @@ public class Dog extends Animal{
     public void sleep() {
         System.out.println("Dog is sleeping!");
     }
-
 }

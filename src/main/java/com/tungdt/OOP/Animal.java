@@ -1,8 +1,10 @@
 package com.tungdt.OOP;
+import com.tungdt.OOP.interfaces.Run;
 
-public abstract class Animal {
+public abstract class Animal implements Run {
     protected String name;
 
+    public void run(){}
     public Animal(String name) {
         this.name = name;
     }
