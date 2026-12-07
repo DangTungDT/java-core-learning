@@ -15,4 +15,8 @@ public abstract class Animal implements Run {
         System.out.println("Speeping");
     }
 
+    public final void animal() {
+        System.out.println("It is an animal!");
+    }
+
 }
